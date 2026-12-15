@@ -6,6 +6,28 @@ Before every test, you need to:
 - Perform some common setup.
 Instead of writing the same code in all 5 tests, we use Test Hooks.*/
 
+//to manage how and when tests are executed, we can use the following hooks: 
+//for eg: for every test we want to launch url for that we can create separate test. and login & logout is required for every test.
+//to achieve reusability
+
+/*
+open app   --->beforeAll()
+
+login      -->beforeEach()
+ find products
+logout     -->afterEach()
+
+login
+ add to cart
+logout
+
+close app
+*/
+
+//Note: we can write hooks inside describe block or outside describe block. If we write hooks inside describe block then it will execute only for that describe block. If we write hooks outside describe block then it will execute for all the tests in the file.
+
+
+
 //beforeEach()
 const { test, expect } = require('@playwright/test');
 

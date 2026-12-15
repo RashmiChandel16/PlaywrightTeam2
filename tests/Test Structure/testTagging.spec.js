@@ -44,4 +44,4 @@ npx playwright test --grep "@regression"
 npx playwright test --grep "@smoke|@regression"
 Run tests that do not have the Smoke tag: npx playwright test --grep-invert @smoke */
 
-//check for AND operator
+//check for AND operator: npx playwright test --grep "(?=.*@smoke)(?=.*@regression)"

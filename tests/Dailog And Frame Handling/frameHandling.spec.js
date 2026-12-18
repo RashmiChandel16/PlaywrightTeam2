@@ -43,7 +43,7 @@ test('frame handling all ways', async ({page}) => {
     //approach1: using name/url of the embedded page(frame)
     //const frame1 = await page.frame('name');  //if name is available
     const frame1 = await page.frame({url: 'https://ui.vision/demo/webtest/frames/frame_1'});  //get the frame into a variable
-    //now we can directly interact with the particular element through theis frame
+    //now we can directly interact with the particular element through this frame
     //await frame1.fill('[name ="mytext1"]', 'rashmi'); //
     await frame1.locator('[name ="mytext1"]').fill('rashmi');
 

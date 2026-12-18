@@ -4,8 +4,8 @@ test('single file upload', async ({ page }) => {
         await page.goto('https://practice.expandtesting.com/upload#google_vignette');
         await expect(page).toHaveTitle('Files Upload page for Automation Testing Practice');
 
-        await page.locator('#fileInput').setInputFiles('tests/Upload Files/img1.jpg');
-        await expect(page.locator('#fileInput')).toHaveValue(/img1.jpg/);
+        await page.locator('#fileInput').setInputFiles('tests/Upload Files/img3.pdf');
+        await expect(page.locator('#fileInput')).toHaveValue(/img3.pdf/);
     }
 )
 
@@ -34,6 +34,7 @@ test('file upload from system', async ({ page }) => {
 test('file upload test from system', async ({ page }) => {
         await page.goto('https://sahitest.com/demo/fileUpload.htm');
         await page.locator('(//form/input)[1]').setInputFiles('C:/Users/RashmiS/OneDrive/Desktop/error_msg.png');
+        await expect(page.locator('(//form/input)[1]')).toHaveValue(/error_msg\.png$/);
         await page.waitForTimeout(10000);
     }
 );

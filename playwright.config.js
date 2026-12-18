@@ -23,6 +23,8 @@ export default defineConfig({
     //browserName: 'chromium',
     //viewport: { width: 1280, height: 720 },
     //screenshot: 'only-on-failure',
+    //video: 'retain-on-failure'
+    //trace: 'retain-on-failure'
     //launchOptions: {
     //                args: ['--start-maximized']
     //               }

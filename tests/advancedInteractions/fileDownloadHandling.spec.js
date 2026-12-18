@@ -61,3 +61,12 @@ test('Download file using absolute path', async ({ page }) => {
 
 
 
+/*
+const path = require('path');
+const fs = require('fs');
+- path → to create Folder/file's path
+- fs → to create folder.
+*/
+
+
+

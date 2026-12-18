@@ -35,10 +35,10 @@ test('Soft Assertion', async ({ page }) => {
 });
 */
 
-/*Hard Assertion	Soft Assertion
-Uses expect()	Uses expect.soft()
+/*Hard Assertion	            Soft Assertion
+Uses expect()	                Uses expect.soft()
 Stops test execution on failure	Continues test execution
-Fails immediately	Records failure
-Remaining steps are skipped	Remaining steps continue
-Default assertion	Explicitly specified
+Fails immediately	            Records failure
+Remaining steps are skipped	    Remaining steps continue
+Default assertion	            Explicitly specified
 */
